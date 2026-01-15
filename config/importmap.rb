@@ -1,0 +1,6 @@
+pin "placer", to: "placer/application.js"
+pin "@hotwired/turbo-rails", to: "turbo.min.js"
+pin "@hotwired/stimulus", to: "stimulus.min.js"
+pin "@hotwired/stimulus-loading", to: "stimulus-loading.js"
+pin "placer/controllers", to: "placer/controllers/index.js"
+pin_all_from "app/javascript/placer/controllers", under: "placer/controllers"

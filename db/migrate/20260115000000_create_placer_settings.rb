@@ -1,0 +1,9 @@
+class CreatePlacerSettings < ActiveRecord::Migration[8.1]
+  def change
+    create_table :placer_settings do |t|
+      t.string :key
+      t.string :value
+      t.timestamps
+    end
+  end
+end

@@ -1,0 +1,16 @@
+source "https://rubygems.org"
+
+# Maintain your gem's version:
+gem "placer", path: "../.."
+
+gem "rails", ">= 8.1.2"
+gem "puma"
+gem "sqlite3"
+gem "jsbundling-rails"
+gem "turbo-rails"
+gem "stimulus-rails"
+gem "propshaft"
+
+group :development, :test do
+  gem "debug"
+end
